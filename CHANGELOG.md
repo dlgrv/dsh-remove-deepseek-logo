@@ -7,6 +7,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.1.2] - 2026-12-01
+
 ### Changed
 
 - README compatibility note now reflects testing through DSH 0.2.2-rc.5.
@@ -48,6 +50,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 - Initial release as `remove-deepseek-logo`: hides the DSH sidebar branding, version string, and hero fish.
 
+[1.1.2]: https://github.com/dlgrv/dsh-remove-deepseek-logo/compare/1.1.1...1.1.2
 [1.1.1]: https://github.com/dlgrv/dsh-remove-deepseek-logo/compare/1.1.0...1.1.1
 [1.1.0]: https://github.com/dlgrv/dsh-remove-deepseek-logo/compare/1.0.5...1.1.0
 [1.0.5]: https://github.com/dlgrv/dsh-remove-deepseek-logo/compare/1.0.4...1.0.5
