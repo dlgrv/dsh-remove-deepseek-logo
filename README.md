@@ -33,7 +33,7 @@ tools are affected.
 
 ## Compatibility
 
-DSH 0.2.x (tested on 0.2.2-rc.1).
+DSH 0.2.x (tested up to 0.2.2-rc.5).
 
 ## Development
 
