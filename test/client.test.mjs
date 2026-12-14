@@ -57,11 +57,19 @@ test('apply injects stylesheet with all hiding rules', () => {
   const css = c.styles.map((s) => s.textContent).join('\n')
   for (const needle of [
     'localBuildBrand', 'localBuildTitle', 'copyVersion', 'buildVersion',
-    'fallbackBrandName', '_fish', 'fishHitbox', 'logoRow', '_headline', '_previewBadge',
+    'fallbackBrandName', '_fishHitbox', 'logoRow', '_headline',
   ]) {
     assert.ok(css.includes(needle), 'css must hide ' + needle)
   }
   assert.ok(/height:\s*0/.test(css), 'logoRow must collapse to zero height')
+})
+
+test('only the hero headline with a fish hitbox is hidden', () => {
+  const c = loadClient()
+  c.plugin.apply({})
+  const css = c.styles[0].textContent
+  assert.ok(css.includes('[class$="_headline"]:has(> [class$="_fishHitbox"])'))
+  assert.doesNotMatch(css, /\[class\$="_headline"\]\s*[,{]/)
 })
 
 test('apply does not register any slots', () => {

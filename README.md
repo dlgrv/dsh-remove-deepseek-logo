@@ -21,19 +21,16 @@ Then add `dsh-remove-deepseek-logo` to `dsh.profile.bundles` in your profile's
 
 ## How it works
 
-- Registers empty occupants into the `sidebar.brand.mark`, `sidebar.brand.name`,
-  and `conversation.hero.brand.mark` slots, replacing the official branding,
-  its fallback, and the animated hero fish.
-- Adds a safety-net stylesheet that hides the version string, any fish fallback,
-  and collapses the logo row. Attribute selectors survive CSS-hash changes
-  between DSH versions.
+- Collapses the sidebar logo row and hides the conversation headline only
+  when it contains the hero fish. No brand slots are replaced.
 
 The plugin changes nothing on the host side: no model requests, sessions, or
 tools are affected.
 
 ## Compatibility
 
-DSH 0.2.x (tested up to 0.2.2-rc.5).
+Previously tested on DSH 0.2.2-rc.5. CSS selectors checked against the DSH
+0.3.0-rc.1 Desktop bundle.
 
 ## Development
 
